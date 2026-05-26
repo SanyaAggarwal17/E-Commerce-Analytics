@@ -1,0 +1,63 @@
+[
+  {
+    "category": "electronics",
+    "products": [
+      {
+        "product_id": "E1004",
+        "total_revenue": 29840.50,
+        "market_share": 0.312
+      },
+      {
+        "product_id": "E1002",
+        "total_revenue": 26510.75,
+        "market_share": 0.277
+      },
+      {
+        "product_id": "E1001",
+        "total_revenue": 20122.90,
+        "market_share": 0.211
+      }
+    ]
+  },
+  {
+    "category": "books",
+    "products": [
+      {
+        "product_id": "B2003",
+        "total_revenue": 24110.20,
+        "market_share": 0.341
+      },
+      {
+        "product_id": "B2001",
+        "total_revenue": 19840.60,
+        "market_share": 0.280
+      },
+      {
+        "product_id": "B2005",
+        "total_revenue": 15222.10,
+        "market_share": 0.215
+      }
+    ]
+  },
+  {
+    "category": "apparel",
+    "products": [
+      {
+        "product_id": "A3002",
+        "total_revenue": 22990.00,
+        "market_share": 0.298
+      },
+      {
+        "product_id": "A3004",
+        "total_revenue": 21450.75,
+        "market_share": 0.278
+      },
+      {
+        "product_id": "A3001",
+        "total_revenue": 17110.30,
+        "market_share": 0.222
+      }
+    ]
+  }
+]
+
